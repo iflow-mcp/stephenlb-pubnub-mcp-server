@@ -1,10 +1,10 @@
 {
-  "name": "@pubnub/mcp",
+  "name": "@iflow-mcp/stephenlb_pubnub-mcp-server",
   "version": "2.0.0",
   "mcpName": "io.github.pubnub/mcp-server",
   "description": "PubNub Model Context Protocol MCP Server for Cursor and Claude",
   "main": "dist/index.js",
-  "bin": "dist/index.js",
+  "bin": {"pubnub-mcp": "dist/index.js"},
   "type": "module",
   "repository": {
     "type": "git",
